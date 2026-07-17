@@ -1,0 +1,103 @@
+.about-mission { align-items: start; }
+
+.value-card {
+  background: #fff;
+  border-radius: var(--radius-md);
+  padding: 2.2rem 1.8rem;
+  box-shadow: var(--shadow-soft);
+  color: var(--gold);
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+.value-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-6px);
+}
+.value-card h3 { color: var(--navy); margin: 1rem 0 0.6rem; }
+.value-card p { font-size: 0.92rem; }
+
+.section--dark .value-card {
+  background: rgba(226,232,240,0.04);
+  border: 1px solid var(--line-on-dark);
+}
+.section--dark .value-card h3 { color: var(--silk); }
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  position: relative;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--sky));
+}
+.timeline__item { position: relative; padding-top: 2.2rem; }
+.timeline__year {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  transform: translateY(-100%);
+  font-family: var(--font-label);
+  font-weight: 700;
+  color: var(--gold);
+  font-size: 0.85rem;
+}
+.timeline__item::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--sky);
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 3px rgba(99,179,237,0.25);
+}
+.timeline__item h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
+.timeline__item p { font-size: 0.9rem; }
+
+@media (max-width: 900px) {
+  .timeline { grid-template-columns: repeat(2, 1fr); }
+  .timeline::before { display: none; }
+}
+@media (max-width: 560px) {
+  .timeline { grid-template-columns: 1fr; }
+}
+
+.team-card {
+  text-align: center;
+  background: rgba(226,232,240,0.04);
+  border: 1px solid var(--line-on-dark);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.4rem;
+  transition: transform 0.4s ease, border-color 0.4s ease;
+}
+.team-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold-dim);
+}
+.team-card img {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 1.2rem;
+  border: 3px solid var(--gold-dim);
+}
+.team-card h3 { color: var(--silk); font-size: 1.1rem; margin-bottom: 0.2rem; }
+.team-card__role {
+  display: block;
+  font-family: var(--font-label);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sky);
+  margin-bottom: 0.8rem;
+}
+.team-card p { font-size: 0.86rem; color: rgba(226,232,240,0.65); }

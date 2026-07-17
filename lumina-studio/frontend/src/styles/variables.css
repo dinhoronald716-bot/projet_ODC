@@ -1,0 +1,37 @@
+:root {
+  /* Palette officielle LUMINA STUDIO (charte graphique v2.0) */
+  --navy-deep: #050914;
+  --navy: #0b132b;
+  --navy-soft: #16213e;
+  --gold: #d69e2e;
+  --gold-light: #ecc372;
+  --gold-dim: rgba(214, 158, 46, 0.35);
+  --silk: #e2e8f0;
+  --sky: #63b3ed;
+  --ivory: #f7f5f0;
+  --ivory-dim: #efece4;
+  --ink: #1a202c;
+  --ink-soft: #4a5568;
+  --line: rgba(11, 19, 43, 0.1);
+  --line-on-dark: rgba(226, 232, 240, 0.14);
+
+  /* Typographie */
+  --font-display: "Playfair Display", "Georgia", serif;
+  --font-label: "Montserrat", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Rythme & structure */
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 26px;
+  --container: 1220px;
+  --section-y: clamp(4.5rem, 8vw, 7.5rem);
+
+  /* Ombres — signature "shadow box" premium, chaleur dorée diffuse */
+  --shadow-soft: 0 10px 30px -12px rgba(11, 19, 43, 0.18);
+  --shadow-card: 0 20px 45px -18px rgba(11, 19, 43, 0.28);
+  --shadow-card-hover: 0 28px 60px -16px rgba(11, 19, 43, 0.38), 0 0 0 1px rgba(214, 158, 46, 0.25);
+  --shadow-gold-glow: 0 0 0 1px rgba(214, 158, 46, 0.3), 0 20px 50px -14px rgba(214, 158, 46, 0.35);
+
+  --ease-lumina: cubic-bezier(0.22, 1, 0.36, 1);
+}

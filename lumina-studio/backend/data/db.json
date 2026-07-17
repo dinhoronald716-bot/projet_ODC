@@ -1,0 +1,334 @@
+{
+  "services": [
+    {
+      "id": "kOMlgvRrRtfa-dkA1tbb8",
+      "slug": "mariage-signature",
+      "title": "Mariage Signature",
+      "shortDescription": "Deux photographes d'exception vous accompagnent des préparatifs au bal, pour une narration visuelle intemporelle de votre union.",
+      "description": "Notre offre Mariage Signature capture l'émotion intime de votre journée avec une double focale artistique et narrative. Présence de deux photographes du matin des préparatifs jusqu'au bal, direction artistique complète, et une sélection rigoureuse de plus de 600 photographies retouchées à la main dans notre style signature clair-obscur.",
+      "icon": "Heart",
+      "image": "https://loremflickr.com/1200/800/wedding,couple/all?lock=1",
+      "deliverables": [
+        "600+ photos retouchées en haute définition",
+        "1 album d'art relié main, papier Hahnemühle",
+        "Galerie en ligne privée et sécurisée",
+        "Coffret de livraison en lin noir"
+      ],
+      "category": "b2c",
+      "order": 1
+    },
+    {
+      "id": "DTeWK1wyKJMi_WzMVrDM4",
+      "slug": "corporate-portrait-art",
+      "title": "Corporate & Portrait d'Art",
+      "shortDescription": "Séances de portraits exécutifs en studio ou dans vos locaux, avec une retouche « Fine Art » digne des plus grands magazines.",
+      "description": "Sublimez l'image de vos collaborateurs et dirigeants grâce à des séances de portraits exécutifs éclairées comme en studio de mode. Chaque portrait bénéficie d'une retouche de peau avancée et d'un étalonnage cinématique pour une cohérence visuelle irréprochable sur tous vos supports corporate.",
+      "icon": "Briefcase",
+      "image": "https://loremflickr.com/1200/800/portrait,executive/all?lock=2",
+      "deliverables": [
+        "5 portraits retouchés par collaborateur",
+        "Retouche avancée « Fine Art »",
+        "Livraison sécurisée multi-format (web & impression)",
+        "Séance en studio ou sur site"
+      ],
+      "category": "b2b",
+      "order": 2
+    },
+    {
+      "id": "S6iX-HHTJZ0K637NjBocw",
+      "slug": "immobilier-prestige",
+      "title": "Immobilier de Prestige",
+      "shortDescription": "Prises de vue HDR intérieures et extérieures et captation aérienne par drone certifié DGAC pour sublimer les biens d'exception.",
+      "description": "Nos pilotes certifiés DGAC et notre parc de capteurs Moyen Format subliment chaque bien immobilier haut de gamme. Rendus HDR d'une précision chirurgicale, plans aériens cinématiques et vidéo de présentation : l'écrin visuel à la hauteur de votre patrimoine.",
+      "icon": "Building2",
+      "image": "https://loremflickr.com/1200/800/architecture,luxury,villa/all?lock=3",
+      "deliverables": [
+        "25 visuels haute définition intérieurs/extérieurs",
+        "1 clip vidéo aérien de 1min30",
+        "Captation drone certifiée DGAC",
+        "Livraison en 72h ouvrées"
+      ],
+      "category": "b2b",
+      "order": 3
+    },
+    {
+      "id": "duhminkFhK3uYpi1DLTDO",
+      "slug": "pack-content-mensuel",
+      "title": "Pack Content Mensuel B2B",
+      "shortDescription": "Un abonnement de création de contenu premium pour alimenter vos réseaux sociaux et votre site e-commerce, mois après mois.",
+      "description": "Confiez-nous la production régulière de vos contenus visuels : photos produits, ambiances de marque et formats courts pour réseaux sociaux. Un flux continu et cohérent, pensé pour renforcer votre positionnement haut de gamme sans effort de coordination de votre côté.",
+      "icon": "Repeat",
+      "image": "https://loremflickr.com/1200/800/product,studio,brand/all?lock=4",
+      "deliverables": [
+        "40 photos produits / ambiance par mois",
+        "5 reels ou shorts par mois",
+        "Direction artistique cohérente sur la durée",
+        "Sans engagement, résiliable à tout moment"
+      ],
+      "category": "b2b",
+      "order": 4
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "uN_bY715beSZzPUdFmeTW",
+      "title": "Mariage au château de Prague",
+      "category": "Mariage",
+      "image": "https://loremflickr.com/1200/800/wedding,church/all?lock=11",
+      "description": "Cérémonie et réception, lumière naturelle et clair-obscur."
+    },
+    {
+      "id": "Vh5i7p86MNoth4xoTjcb4",
+      "title": "Villa contemporaine, vue aérienne",
+      "category": "Immobilier",
+      "image": "https://loremflickr.com/1200/800/villa,drone,architecture/all?lock=12",
+      "description": "Captation drone 8K d'une propriété de prestige."
+    },
+    {
+      "id": "yNJsLpBIACWagelQSmuou",
+      "title": "Portrait exécutif — Direction Générale",
+      "category": "Corporate",
+      "image": "https://loremflickr.com/1200/800/portrait,business/all?lock=13",
+      "description": "Séance en studio, lumière calibrée Profoto."
+    },
+    {
+      "id": "MUP8vTTvyRjb-mi73TYDo",
+      "title": "Préparatifs de mariée",
+      "category": "Mariage",
+      "image": "https://loremflickr.com/1200/800/bride,wedding,dress/all?lock=14",
+      "description": "Instants intimes capturés en lumière naturelle."
+    },
+    {
+      "id": "dBGmq9twppuqo0RLLJQht",
+      "title": "Boutique-hôtel de luxe",
+      "category": "Corporate",
+      "image": "https://loremflickr.com/1200/800/hotel,interior,luxury/all?lock=15",
+      "description": "Reportage d'ambiance pour un boutique-hôtel cinq étoiles."
+    },
+    {
+      "id": "qtDEWB-gqodhjpTzIZ6Ip",
+      "title": "Domaine viticole vu du ciel",
+      "category": "Immobilier",
+      "image": "https://loremflickr.com/1200/800/vineyard,aerial/all?lock=16",
+      "description": "Vue aérienne panoramique au lever du soleil."
+    },
+    {
+      "id": "AKydmXk5krlKFiRHw5zjG",
+      "title": "Alliance et détails du jour J",
+      "category": "Mariage",
+      "image": "https://loremflickr.com/1200/800/rings,wedding,details/all?lock=17",
+      "description": "Macro-photographie des détails précieux du mariage."
+    },
+    {
+      "id": "BCvuHhVw03qimBp02wqWM",
+      "title": "Campagne produit — Collection été",
+      "category": "Mode",
+      "image": "https://loremflickr.com/1200/800/fashion,product,studio/all?lock=18",
+      "description": "Shooting produit pour une marque de prêt-à-porter."
+    },
+    {
+      "id": "2mEa9S7n-_rmH5wNtl7M-",
+      "title": "Bal & premières danses",
+      "category": "Mariage",
+      "image": "https://loremflickr.com/1200/800/dancefloor,wedding,night/all?lock=19",
+      "description": "Ambiance nocturne, jeux de lumière artistiques."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "JJVTbXYGTEQ73cjZN-Nto",
+      "name": "Éléonore & Jean",
+      "role": "Mariés, mai 2026",
+      "quote": "Une équipe d'une discrétion et d'un professionnalisme rares. Nos photos racontent notre histoire avec une poésie que nous n'espérions même pas.",
+      "avatar": "https://loremflickr.com/1200/800/portrait,couple/all?lock=21",
+      "rating": 5
+    },
+    {
+      "id": "4jHOJtydHI5lZBM5Hz_SJ",
+      "name": "Marc D.",
+      "role": "Directeur, Boutique-Hôtel Le Riviera",
+      "quote": "LUMINA STUDIO a transformé notre communication visuelle. Les rendus drone et les photos d'intérieur ont un niveau de finition digne des plus grands groupes hôteliers.",
+      "avatar": "https://loremflickr.com/1200/800/portrait,man,business/all?lock=22",
+      "rating": 5
+    },
+    {
+      "id": "l72FNqfy5gro5kWlCBuUK",
+      "name": "Sophie R.",
+      "role": "Directrice Marketing, Maison de Mode",
+      "quote": "L'abonnement Content Mensuel nous a fait gagner un temps précieux tout en élevant significativement la qualité de notre feed Instagram.",
+      "avatar": "https://loremflickr.com/1200/800/portrait,woman,business/all?lock=23",
+      "rating": 5
+    },
+    {
+      "id": "nNuSuiPDhJsubiSZf4wNN",
+      "name": "Antoine & Camille",
+      "role": "Mariés, septembre 2025",
+      "quote": "Le coffret de livraison à lui seul valait le déplacement. Un service haut de gamme du premier rendez-vous jusqu'à la remise de l'album.",
+      "avatar": "https://loremflickr.com/1200/800/portrait,couple,outdoor/all?lock=24",
+      "rating": 5
+    }
+  ],
+  "blog": [
+    {
+      "id": "PB2qY4N7gB7_VEhqC3SwP",
+      "slug": "choisir-photographe-mariage-haut-de-gamme",
+      "title": "Comment choisir son photographe de mariage haut de gamme en 2026",
+      "excerpt": "Les critères essentiels pour sélectionner un photographe capable de sublimer votre journée sans compromis sur l'exigence artistique.",
+      "content": "Choisir son photographe de mariage est l'une des décisions les plus déterminantes dans l'organisation d'une union d'exception. Au-delà du simple book, il convient d'évaluer la cohérence artistique du portfolio, la qualité de la relation humaine instaurée dès le premier échange, et la capacité du studio à gérer une équipe complète (photographe, retoucheur, éventuellement pilote de drone) avec la même exigence de bout en bout. Chez LUMINA STUDIO, nous considérons chaque mariage comme une œuvre à part entière : la lumière est étudiée en amont, la direction artistique est co-construite avec les mariés, et chaque tirage final est validé selon un standard muséal. Un bon photographe haut de gamme se distingue également par sa discrétion durant la journée et par la sécurité apportée à vos données (galerie privée chiffrée, sauvegardes redondantes). Enfin, la question du support de livraison a toute son importance : un album relié à la main sur papier d'art n'a rien à voir avec un simple fichier numérique, et transforme vos souvenirs en un véritable patrimoine familial transmissible.",
+      "image": "https://loremflickr.com/1200/800/wedding,photographer/all?lock=31",
+      "date": "2026-06-02",
+      "author": "Alexandre D., Directeur Artistique",
+      "category": "Mariage",
+      "readTime": "5 min"
+    },
+    {
+      "id": "RlSISVlyymOGial4wWU4r",
+      "slug": "photographie-immobiliere-drone-tendances",
+      "title": "Photographie immobilière et drone : les tendances 2026 de l'immobilier de prestige",
+      "excerpt": "HDR, captation aérienne 8K et vidéo cinématique : comment les biens d'exception se vendent désormais grâce à l'image.",
+      "content": "Le marché de l'immobilier de prestige s'est profondément transformé avec l'essor de la captation aérienne par drone et des rendus HDR haute définition. Les acquéreurs internationaux, souvent distants, se forgent une première impression déterminante à travers les visuels diffusés en ligne. Un bien d'exception mérite une mise en scène à la hauteur : lumière naturelle maîtrisée, angles architecturaux pensés, et une vidéo aérienne capable de révéler l'environnement paysager du bien (domaine, littoral, vignoble). La réglementation DGAC impose par ailleurs des certifications strictes aux opérateurs de drone professionnels, gage de sécurité et de qualité pour nos clients. Chez LUMINA STUDIO, chaque mission immobilière associe un pilote certifié, un photographe d'architecture et un monteur spécialisé en étalonnage cinématique, pour une livraison sous 72 heures ouvrées.",
+      "image": "https://loremflickr.com/1200/800/drone,realestate/all?lock=32",
+      "date": "2026-05-18",
+      "author": "Thomas L., Photographe & Pilote Drone",
+      "category": "Immobilier",
+      "readTime": "4 min"
+    },
+    {
+      "id": "h1tmwap8K1IJ6rKisyHoW",
+      "slug": "portrait-corporate-image-de-marque",
+      "title": "Portrait corporate : pourquoi investir dans l'image de vos dirigeants",
+      "excerpt": "Un portrait exécutif de qualité renforce la crédibilité et la mémorabilité de votre marque personnelle et corporate.",
+      "content": "Dans un monde professionnel où LinkedIn et les sites d'entreprise sont souvent le premier point de contact, la qualité du portrait corporate est un investissement stratégique trop souvent négligé. Un éclairage maîtrisé, une direction artistique cohérente avec la charte de marque, et une retouche subtile mais précise participent directement à la perception de sérieux et d'excellence d'une organisation. Chez LUMINA STUDIO, nos séances de portrait exécutif s'appuient sur un éclairage de studio Profoto modulable, en studio comme dans vos locaux, pour une cohérence visuelle sur l'ensemble de vos supports de communication.",
+      "image": "https://loremflickr.com/1200/800/portrait,office/all?lock=33",
+      "date": "2026-04-30",
+      "author": "Elena R., Chef Retoucheuse",
+      "category": "Corporate",
+      "readTime": "3 min"
+    },
+    {
+      "id": "B9VHNMO_f2slEtigNg8mz",
+      "slug": "creation-contenu-reseaux-sociaux-marques-luxe",
+      "title": "Création de contenu pour réseaux sociaux : la méthode des marques de luxe",
+      "excerpt": "Comment structurer une grille Instagram cohérente et un flux de contenu régulier sans sacrifier l'exigence artistique.",
+      "content": "Les marques de luxe qui réussissent sur les réseaux sociaux appliquent une discipline visuelle stricte : alternance maîtrisée entre photographie de produit et contenu d'ambiance, cohérence chromatique sur l'ensemble de la grille, et régularité de publication. Notre Pack Content Mensuel B2B a été conçu pour répondre à cette exigence : chaque mois, une équipe dédiée produit un ensemble de visuels et de formats courts (reels, shorts) pensés pour s'intégrer harmonieusement dans votre identité de marque, sans que vous ayez à gérer la coordination créative au quotidien.",
+      "image": "https://loremflickr.com/1200/800/socialmedia,brand,content/all?lock=34",
+      "date": "2026-04-10",
+      "author": "Sophie M., Studio Manager",
+      "category": "Marketing",
+      "readTime": "4 min"
+    }
+  ],
+  "pricing": [
+    {
+      "id": "XbdEAfGxv6gsSe3a1w8in",
+      "serviceSlug": "mariage-signature",
+      "name": "Mariage Signature",
+      "price": "3 500 €",
+      "unit": "par événement",
+      "highlight": true,
+      "features": [
+        "2 photographes présents toute la journée",
+        "600+ photos retouchées",
+        "1 album d'art fait main",
+        "Galerie en ligne privée sécurisée"
+      ]
+    },
+    {
+      "id": "aZBl7uOvAkRpiteS5_574",
+      "serviceSlug": "corporate-portrait-art",
+      "name": "Corporate Executive",
+      "price": "250 €",
+      "unit": "par collaborateur (min. 5)",
+      "highlight": false,
+      "features": [
+        "5 portraits retouchés par personne",
+        "Retouche Fine Art avancée",
+        "Séance en studio ou sur site",
+        "Livraison multi-format"
+      ]
+    },
+    {
+      "id": "1ESsqBhu862y1jJ2iQIp5",
+      "serviceSlug": "immobilier-prestige",
+      "name": "Immobilier & Drone Prestige",
+      "price": "1 200 €",
+      "unit": "par propriété",
+      "highlight": false,
+      "features": [
+        "25 photos HDR intérieures/extérieures",
+        "Captation drone 8K certifiée DGAC",
+        "1 clip vidéo de 1min30",
+        "Livraison en 72h ouvrées"
+      ]
+    },
+    {
+      "id": "574TmA27k8tgx4X3X3s9W",
+      "serviceSlug": "pack-content-mensuel",
+      "name": "Abonnement Content B2B",
+      "price": "1 800 €",
+      "unit": "par mois",
+      "highlight": false,
+      "features": [
+        "40 photos produits / ambiance",
+        "5 reels / shorts par mois",
+        "Direction artistique continue",
+        "Sans engagement"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "Up6a6iYvsuzoBXCUZrnes",
+      "question": "Quels sont vos délais de livraison ?",
+      "answer": "Les délais varient selon la prestation : 72h ouvrées pour l'immobilier, 3 à 4 semaines pour un mariage complet (le temps d'une sélection et retouche minutieuse), et une livraison mensuelle continue pour les abonnements corporate."
+    },
+    {
+      "id": "ftIlhkTC9w9L-3JGPBUqP",
+      "question": "Intervenez-vous en dehors de votre région ?",
+      "answer": "Oui, notre équipe se déplace en France et à l'international pour les mariages et projets immobiliers d'exception. Les frais de déplacement sont calculés au cas par cas et communiqués avant signature du devis."
+    },
+    {
+      "id": "doYLTiAP0NMKYBs9yBZx0",
+      "question": "Comment se déroule la sécurisation de nos données et photos ?",
+      "answer": "Toutes nos données sont chiffrées, sauvegardées quotidiennement sur serveur local puis répliquées sur un cloud souverain basé en Europe. Vos galeries en ligne sont protégées par accès privé et sécurisé."
+    },
+    {
+      "id": "N3t-kr1CxkBsc6zJGrZNO",
+      "question": "Vos pilotes de drone sont-ils certifiés ?",
+      "answer": "Oui, l'ensemble de nos opérateurs drone possèdent une certification DGAC en cours de validité et suivent une formation continue ainsi qu'une veille réglementaire bi-mensuelle."
+    },
+    {
+      "id": "-hM1Igm1n7Qdu8xdMdyaQ",
+      "question": "Proposons-nous des forfaits sur mesure ?",
+      "answer": "Notre grille tarifaire présente nos forfaits standards, mais chaque projet peut faire l'objet d'un devis personnalisé selon vos besoins spécifiques (durée, nombre de livrables, exclusivité de licence d'usage)."
+    },
+    {
+      "id": "8Wvi9lanT5XVNNdVxgrLu",
+      "question": "Quel est le mode de paiement et les modalités d'acompte ?",
+      "answer": "Un acompte de 30% est demandé à la signature du devis pour bloquer la date, le solde étant réglé à la livraison des livrables finaux. Virement bancaire et carte bancaire sont acceptés."
+    },
+    {
+      "id": "P12u54jUlR4NBllQy5amX",
+      "question": "Puis-je résilier mon abonnement Pack Content Mensuel à tout moment ?",
+      "answer": "Oui, notre abonnement B2B est sans engagement et résiliable à tout moment avec un simple préavis de 30 jours."
+    },
+    {
+      "id": "uXA_xJjGjYi43iO4BjbiP",
+      "question": "Utilisez-vous l'intelligence artificielle dans votre post-production ?",
+      "answer": "L'IA est utilisée ponctuellement en post-production pour assister certaines retouches techniques (par exemple le nettoyage de ciel ou l'optimisation du bruit numérique), toujours sous supervision humaine et dans le respect de l'intégrité artistique de chaque image."
+    }
+  ],
+  "messages": [],
+  "settings": {
+    "siteName": "LUMINA STUDIO",
+    "tagline": "Capturer l'essentiel, sublimer l'émotion",
+    "email": "partenaires@luminastudio.com",
+    "phone": "+33 (0)1 72 83 91 00",
+    "address": "12 Rue de la Paix, 75002 Paris",
+    "instagram": "https://instagram.com/luminastudio",
+    "admin": {
+      "email": "admin@luminastudio.fr",
+      "passwordHash": "$2a$10$gWAEqxlLxblER8kYgu1.PehpZlIOXP7dFUPo077LsJlVaNeMEVn9S"
+    }
+  }
+}

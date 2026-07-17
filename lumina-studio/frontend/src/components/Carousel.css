@@ -1,0 +1,35 @@
+.lumina-carousel {
+  padding-bottom: 3rem;
+}
+
+.lumina-carousel .swiper-pagination-bullet {
+  background: var(--gold);
+  opacity: 0.35;
+  width: 8px;
+  height: 8px;
+}
+
+.lumina-carousel .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: var(--gold);
+}
+
+.lumina-carousel .swiper-button-next,
+.lumina-carousel .swiper-button-prev {
+  color: var(--gold);
+  transform: scale(0.6);
+  background: rgba(11, 19, 43, 0.55);
+  border-radius: 50%;
+  width: 46px !important;
+  height: 46px !important;
+  backdrop-filter: blur(6px);
+}
+
+.lumina-carousel .swiper-button-next:after,
+.lumina-carousel .swiper-button-prev:after {
+  font-size: 1.1rem !important;
+}
+
+.section--dark .lumina-carousel .swiper-pagination-bullet {
+  background: var(--silk);
+}

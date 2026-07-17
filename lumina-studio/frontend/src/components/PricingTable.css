@@ -1,0 +1,94 @@
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.pricing-card {
+  background: #fff;
+  border-radius: var(--radius-md);
+  padding: 2.4rem 1.8rem;
+  box-shadow: var(--shadow-card);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.5s var(--ease-lumina), box-shadow 0.5s var(--ease-lumina);
+  border: 1px solid transparent;
+}
+.pricing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.pricing-card--highlight {
+  background: var(--navy);
+  border-color: var(--gold-dim);
+}
+.pricing-card--highlight h3,
+.pricing-card--highlight .pricing-card__amount { color: var(--silk); }
+.pricing-card--highlight .pricing-card__unit { color: rgba(226,232,240,0.6); }
+.pricing-card--highlight .pricing-card__features li { color: rgba(226,232,240,0.85); }
+.pricing-card--highlight .pricing-card__features svg { color: var(--gold); }
+
+.pricing-card__ribbon {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gold);
+  color: var(--navy-deep);
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.pricing-card__price {
+  margin: 1.2rem 0 1.6rem;
+}
+.pricing-card__amount {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  color: var(--navy);
+  font-weight: 700;
+  display: block;
+}
+.pricing-card__unit {
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.pricing-card__features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  flex-grow: 1;
+}
+.pricing-card__features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.85rem;
+}
+.pricing-card__features svg {
+  color: var(--gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+@media (max-width: 1080px) {
+  .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 620px) {
+  .pricing-grid { grid-template-columns: 1fr; }
+}
